@@ -15,7 +15,7 @@ To create orthographic view of given 3D model
 ### STEP-1:
 Open Fusion 360 and select file and click new file
 
-### STEP-2:
+### STEP-2:.
 Select sketch option and choose create sketch
 
 ### STEP-3: 
